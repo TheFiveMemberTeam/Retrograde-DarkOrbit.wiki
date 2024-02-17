@@ -1,1 +1,1 @@
-Welcome to the Retrograde-DarkOrbit wiki!
+Retrograde Dark Orbit is a hidden role web game.
